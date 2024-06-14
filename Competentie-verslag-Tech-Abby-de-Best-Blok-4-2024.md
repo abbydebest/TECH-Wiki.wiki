@@ -2,9 +2,9 @@
 
 ## A. Oriënteren en begrijpen
 
-* Kiest en verantwoordt passende technische oplossingen bij het ontwerpprobleem
+* **Kiest en verantwoordt passende technische oplossingen bij het ontwerpprobleem**
 
-Goed, omdat
+**Goed**, omdat
 
 1. Ik met diepgaand begrip van techniek en context mijn opties en keuzes heb verantwoord bij het proces van de profielpagina:
 
